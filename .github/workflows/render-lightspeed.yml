@@ -5,7 +5,7 @@ on:
     inputs:
       frames:
         description: "Frame range, e.g. 0-150 for a quick test. Leave empty for the full video."
-        default: "0-150"
+        default: "0-500"
       tts:
         description: "Narration engine"
         type: choice
