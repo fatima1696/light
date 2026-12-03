@@ -1,0 +1,27 @@
+{
+  "name": "lightspeed",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "selftest": "tsx scripts/selftest-lightspeed.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.x",
+    "@remotion/google-fonts": "4.0.x",
+    "@remotion/three": "4.0.x",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.x",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "18.3.12",
+    "@types/three": "0.170.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
